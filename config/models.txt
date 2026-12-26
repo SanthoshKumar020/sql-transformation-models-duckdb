@@ -1,0 +1,12 @@
+# Build order: staging -> intermediate -> marts.
+# One SQL file per model; the runner executes them top to bottom.
+sql/staging/stg_customers.sql
+sql/staging/stg_products.sql
+sql/staging/stg_orders.sql
+sql/intermediate/int_orders_enriched.sql
+sql/marts/dim_customer.sql
+sql/marts/dim_product.sql
+sql/marts/dim_date.sql
+sql/marts/fct_orders.sql
+sql/marts/mart_daily_revenue.sql
+sql/marts/mart_customer_summary.sql
