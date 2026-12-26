@@ -1,0 +1,17 @@
+product_id,product_name,category,list_price_inr
+P001,Product 001,electronics,1999
+P002,Product 002,home,1299
+P003,Product 003,fitness,799
+P004,Product 004,office,499
+P005,Product 005,electronics,499
+P006,Product 006,home,1999
+P007,Product 007,fitness,1299
+P008,Product 008,office,299
+P009,Product 009,electronics,5999
+P010,Product 010,home,299
+P011,Product 011,fitness,5999
+P012,Product 012,office,299
+P013,Product 013,electronics,499
+P014,Product 014,home,3499
+P015,Product 015,fitness,499
+P016,Product 016,office,5999

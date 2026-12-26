@@ -1,0 +1,41 @@
+customer_id,customer_name,city,segment,signup_date
+C001,Customer 001,Pune,consumer,2025-01-13
+C002,Customer 002,Pune,consumer,2025-05-06
+C003,Customer 003,Bengaluru,consumer,2025-02-22
+C004,Customer 004,Pune,enterprise,2025-02-14
+C005,Customer 005,Madurai,small_business,2025-01-17
+C006,Customer 006,Chennai,consumer,2025-04-22
+C007,Customer 007,Bengaluru,enterprise,2025-11-05
+C008,Customer 008,Chennai,enterprise,2025-04-12
+C009,Customer 009,  pune ,enterprise,2025-08-03
+C010,Customer 010,Bengaluru,small_business,2025-10-29
+C011,Customer 011,Hyderabad,consumer,2025-03-23
+C012,Customer 012,Pune,small_business,2025-06-24
+C013,Customer 013,Hyderabad,consumer,2025-04-21
+C014,Customer 014,Hyderabad,consumer,2025-02-17
+C015,Customer 015,Coimbatore,consumer,2025-07-03
+C016,Customer 016,Hyderabad,enterprise,2025-05-16
+C017,Customer 017,Chennai,small_business,2025-10-02
+C018,Customer 018,  chennai ,small_business,2025-02-10
+C019,Customer 019,Madurai,consumer,2025-11-18
+C020,Customer 020,Madurai,consumer,2025-10-23
+C021,Customer 021,Bengaluru,consumer,2025-01-24
+C022,Customer 022,Pune,consumer,2025-05-29
+C023,Customer 023,Chennai,consumer,2025-02-21
+C024,Customer 024,Coimbatore,consumer,2025-08-21
+C025,Customer 025,Pune,consumer,2025-03-25
+C026,Customer 026,Hyderabad,consumer,2025-04-18
+C027,Customer 027,  pune ,consumer,2025-02-06
+C028,Customer 028,Madurai,consumer,2025-10-01
+C029,Customer 029,Pune,consumer,2025-03-25
+C030,Customer 030,Coimbatore,small_business,2025-05-19
+C031,Customer 031,Pune,enterprise,2025-04-23
+C032,Customer 032,Pune,consumer,2025-01-29
+C033,Customer 033,Bengaluru,consumer,2025-06-11
+C034,Customer 034,Coimbatore,consumer,2025-02-03
+C035,Customer 035,Bengaluru,enterprise,2025-06-11
+C036,Customer 036,  bengaluru ,small_business,2025-07-22
+C037,Customer 037,Pune,small_business,2025-03-15
+C038,Customer 038,Hyderabad,consumer,2025-05-07
+C039,Customer 039,Pune,enterprise,2025-10-03
+C040,Customer 040,Hyderabad,enterprise,2025-08-08
